@@ -28,7 +28,7 @@ export default function Navbar() {
         </li>
         <li>
           <Link
-            href="/posts"
+            href="/blog"
             className="hover:text-sky-700 hover:underline transition-colors"
           >
             Posts
